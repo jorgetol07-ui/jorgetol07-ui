@@ -43,4 +43,4 @@ into a personal advisor: shoppers describe what they need in plain language and 
 
 ### 📫 Contact
 
-[indojorgetol@gmail.com](mailto:indojorgetol@gmail.com) · [cosmeticai.es](https://cosmeticai.es)
+[toledoj2007@gmail.com](mailto:toledoj2007@gmail.com) · [cosmeticai.es](https://cosmeticai.es)
